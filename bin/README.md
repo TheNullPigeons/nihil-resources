@@ -1,11 +1,7 @@
 # bin
 
-Put tiny helper wrappers here.
+Small portable binaries and helper scripts meant to be transferred to a target, such as `nc-linux-x64`.
 
-This directory is added to `PATH` by `setup/zsh/zshrc`, so anything here becomes directly callable in Nihil shells.
+This directory is not added to `PATH`. Inside a Nihil container it is available at `/opt/resources/bin/`, read-only.
 
-Good candidates:
-
-- wrappers around common resource paths
-- small fetch helpers
-- convenience scripts that glue existing tools together
+Tools that must run directly in Nihil shells belong in `nihil-images`, not here.
