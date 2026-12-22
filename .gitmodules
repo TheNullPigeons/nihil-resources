@@ -62,3 +62,6 @@
 [submodule "windows/privesc/CoercedPotato"]
 	path = windows/privesc/CoercedPotato
 	url = https://github.com/Prepouce/CoercedPotato
+[submodule "mobile/frida/frida-interception-and-unpinning"]
+	path = mobile/frida/frida-interception-and-unpinning
+	url = https://github.com/httptoolkit/frida-interception-and-unpinning

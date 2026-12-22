@@ -44,6 +44,8 @@ ligolo-ng agent (Linux ARM64),https://github.com/nicocha30/ligolo-ng,"Tunneling/
 ligolo-ng agent (Windows x86_64),https://github.com/nicocha30/ligolo-ng,"Tunneling/pivoting agent side, dropped on a Windows foothold."
 ligolo-ng proxy (Linux x86_64),https://github.com/nicocha30/ligolo-ng,"Tunneling/pivoting proxy side, runs on the attacker machine (nihil container). Manages tunnels from agents."
 ligolo-ng proxy (Windows x86_64),https://github.com/nicocha30/ligolo-ng,ligolo-ng proxy compiled for Windows (cross-op pivot scenarios).
+Sigma rules (core),https://github.com/SigmaHQ/sigma,"SigmaHQ stable, high and critical rules. Convert with sigma-cli for the SIEM in place."
+UAC (Unix-like Artifacts Collector),https://github.com/tclahr/uac,"Live response collection for Linux, macOS and other Unix hosts. Copy the archive, extract, run ./uac -p ir_triage /tmp/out as root."
 PowerSploit,https://github.com/PowerShellMafia/PowerSploit,"Post-exploitation PowerShell framework (PowerView, PowerUp, etc.)."
 ADModule,https://github.com/samratashok/ADModule,"Microsoft Active Directory PowerShell module files, useful on systems without RSAT."
 mimikatz (source),https://github.com/gentilkiwi/mimikatz,"Windows credential extraction toolkit, source tree (no precompiled binaries on master). For ready-to-drop binaries see the mimikatz entry."
@@ -69,3 +71,4 @@ Inveigh (full repo),https://github.com/Kevin-Robertson/Inveigh,"LLMNR/NBNS/mDNS 
 SharpEfsPotato,https://github.com/bugch3ck/SharpEfsPotato,MS-EFSR EfsRpcOpenFileRaw SeImpersonatePrivilege exploit. Compiled from source and committed (no pre-built releases available).
 SigmaPotato,https://github.com/tylerdotrar/SigmaPotato,"GodPotato fork with PowerShell/.NET reflection support. SeImpersonatePrivilege on Windows 8-11, Server 2012-2022."
 CheckPort,https://raw.githubusercontent.com/jakobfriedl/precompiled-binaries/5c447cea1ea90b3e3aafa5afa4f31a57657fd1f4/PrivilegeEscalation/KrbRelay/CheckPort.exe,"KrbRelay companion (cube0x0/KrbRelay): finds a TCP port that SYSTEM is allowed to use through the Windows firewall, to pass as the KrbRelay -port value. No upstream release: prebuilt binary from jakobfriedl/precompiled-binaries, pinned by commit and sha256."
+Frida interception and unpinning scripts,https://github.com/httptoolkit/frida-interception-and-unpinning,"Android and iOS certificate unpinning, root detection bypass and proxy redirection. Set the proxy in config.js, then frida -U -l config.js -l native-connect-hook.js -l android/android-certificate-unpinning.js -f app.id."

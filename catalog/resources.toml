@@ -643,6 +643,37 @@ extract = true
 sha256 = ""
 notes = "ligolo-ng proxy compiled for Windows (cross-op pivot scenarios)."
 
+[[resource]]
+id = "sigma-core"
+name = "Sigma rules (core)"
+category = "defender"
+profiles = ["full", "defender"]
+target = "defender/detection/sigma"
+kind = "release_asset"
+github = "SigmaHQ/sigma"
+asset_pattern = "^sigma_core\\.zip$"
+fallback_url = "https://github.com/SigmaHQ/sigma/releases/download/r2026-07-01/sigma_core.zip"
+enabled = true
+executable = false
+extract = true
+sha256 = ""
+notes = "SigmaHQ stable, high and critical rules. Convert with sigma-cli for the SIEM in place."
+
+[[resource]]
+id = "uac"
+name = "UAC (Unix-like Artifacts Collector)"
+category = "defender"
+profiles = ["full", "defender"]
+target = "defender/collection/uac.tar.gz"
+kind = "release_asset"
+github = "tclahr/uac"
+asset_pattern = "^uac-[0-9.]+\\.tar\\.gz$"
+fallback_url = "https://github.com/tclahr/uac/releases/download/v3.5.0/uac-3.5.0.tar.gz"
+enabled = true
+executable = false
+sha256 = ""
+notes = "Live response collection for Linux, macOS and other Unix hosts. Copy the archive, extract, run ./uac -p ir_triage /tmp/out as root."
+
 # ===========================================================================
 # kind = "submodule" : full upstream git repo pinned as a git submodule.
 # `target` is the submodule path inside this repo. Optional `branch` field
@@ -933,3 +964,16 @@ enabled = true
 executable = false
 sha256 = "88b61c15b152274439f7639dbbeca8839b6ca20e52599cd6e1493a3e3533668f"
 notes = "KrbRelay companion (cube0x0/KrbRelay): finds a TCP port that SYSTEM is allowed to use through the Windows firewall, to pass as the KrbRelay -port value. No upstream release: prebuilt binary from jakobfriedl/precompiled-binaries, pinned by commit and sha256."
+
+[[resource]]
+id = "frida-interception-and-unpinning"
+name = "Frida interception and unpinning scripts"
+category = "mobile"
+profiles = ["full", "mobile"]
+target = "mobile/frida/frida-interception-and-unpinning"
+kind = "submodule"
+repo = "https://github.com/httptoolkit/frida-interception-and-unpinning"
+enabled = true
+executable = false
+sha256 = ""
+notes = "Android and iOS certificate unpinning, root detection bypass and proxy redirection. Set the proxy in config.js, then frida -U -l config.js -l native-connect-hook.js -l android/android-certificate-unpinning.js -f app.id."
