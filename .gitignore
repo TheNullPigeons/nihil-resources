@@ -11,6 +11,8 @@ downloads/
 /windows/audit/PingCastle/PingCastleAutoUpdater.exe
 /windows/sysinternals/RDCMan.exe
 /windows/sysinternals/RDCMan-x86.exe
+# Fetched by `nihil resources sync` (kind=url, pinned with sha256).
+/windows/audit/ADcheck-1.7.1-x64.msi
 
 # ligolo-ng runtime artifacts (session history, config, self-signed certs)
 /linux/pivot/ligolo-ng/ligolo-ng.history
