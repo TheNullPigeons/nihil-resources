@@ -34,6 +34,8 @@ ASPX Shell,https://raw.githubusercontent.com/xl7dev/WebShell/f7cd87feb5ef0375fc7
 cmdjsp,https://raw.githubusercontent.com/xl7dev/WebShell/f7cd87feb5ef0375fc7a7cbcfea15713a3fb5c5b/Jsp/cmdjsp.jsp,Minimal JSP command shell.
 devilzShell JSP,https://raw.githubusercontent.com/xl7dev/WebShell/f7cd87feb5ef0375fc7a7cbcfea15713a3fb5c5b/Jsp/devilzShell.jsp,JSP shell variant.
 write_aspx_file.ashx,https://raw.githubusercontent.com/xl7dev/WebShell/f7cd87feb5ef0375fc7a7cbcfea15713a3fb5c5b/Ashx/write_aspx_file.ashx,ASHX helper that writes an ASPX shell.
+"socat (static, Linux x86_64)",https://github.com/ernw/static-toolbox/releases/download/socat-v1.7.4.4/socat-1.7.4.4-x86_64,"Static socat 1.7.4.4 for footholds without it: relays, port forwards, full TTY reverse shells."
+"BusyBox (static, Linux x86_64)",https://busybox.net/downloads/binaries/1.35.0-x86_64-linux-musl/busybox,"Static BusyBox 1.35.0 (musl): wget, nc, tar, base64 and more on stripped-down hosts."
 "linPEAS (sh, latest release)",https://github.com/carlospolop/PEASS-ng,Linux Privilege Escalation Awesome Script. Pinned to latest GitHub release.
 winPEAS x64,https://github.com/carlospolop/PEASS-ng,Windows Privilege Escalation Awesome Script (x64 binary).
 GodPotato (.NET 4),https://github.com/BeichenDream/GodPotato,Abuse SeImpersonatePrivilege on recent Windows.

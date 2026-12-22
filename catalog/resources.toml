@@ -490,6 +490,34 @@ sha256 = "7a307a1f9ba2ba079094e078395e58d277cc178216ea0799beb3502347e9ea28"
 notes = "ASHX helper that writes an ASPX shell."
 
 
+# Transfer binaries (bin/)
+
+[[resource]]
+id = "socat-static"
+name = "socat (static, Linux x86_64)"
+category = "bin"
+profiles = ["full", "ad", "web", "defender", "mobile"]
+target = "bin/socat-linux-x64"
+kind = "url"
+url = "https://github.com/ernw/static-toolbox/releases/download/socat-v1.7.4.4/socat-1.7.4.4-x86_64"
+enabled = true
+executable = true
+sha256 = "19fd284b8d48feff2a15cc37bd9ba070223da575e4e84623aea4b88f6efeb597"
+notes = "Static socat 1.7.4.4 for footholds without it: relays, port forwards, full TTY reverse shells."
+
+[[resource]]
+id = "busybox-static"
+name = "BusyBox (static, Linux x86_64)"
+category = "bin"
+profiles = ["full", "ad", "web", "defender", "mobile"]
+target = "bin/busybox-linux-x64"
+kind = "url"
+url = "https://busybox.net/downloads/binaries/1.35.0-x86_64-linux-musl/busybox"
+enabled = true
+executable = true
+sha256 = "6e123e7f3202a8c1e9b1f94d8941580a25135382b99e8d3e34fb858bba311348"
+notes = "Static BusyBox 1.35.0 (musl): wget, nc, tar, base64 and more on stripped-down hosts."
+
 # ===========================================================================
 # kind = "release_asset" : resolve latest release of github=owner/repo and
 # pick the asset whose name matches the regex asset_pattern.
