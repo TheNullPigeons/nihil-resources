@@ -1,7 +1,7 @@
 Resource,Link,Description
 PowerView,https://raw.githubusercontent.com/PowerShellMafia/PowerSploit/master/Recon/PowerView.ps1,Classic AD enumeration helper. Review and pin before enabling.
 Linux Smart Enumeration,https://raw.githubusercontent.com/diego-treitos/linux-smart-enumeration/master/lse.sh,Lightweight Linux enumeration script.
-p0wny-shell,https://raw.githubusercontent.com/flozz/p0wny-shell/master/shell.php,Single-file PHP shell. Keep disabled unless explicitly needed.
+p0wny-shell,https://raw.githubusercontent.com/flozz/p0wny-shell/master/shell.php,"Single-file PHP shell (interactive web terminal). Drop it only where the engagement allows a webshell, and remove it afterwards."
 Inveigh,https://raw.githubusercontent.com/Kevin-Robertson/Inveigh/master/Inveigh.ps1,PowerShell LLMNR/NBNS/mDNS/HTTP spoofing toolkit.
 Inveigh-Relay,https://raw.githubusercontent.com/Kevin-Robertson/Inveigh/master/Inveigh-Relay.ps1,Relay-focused companion script for Inveigh.
 Powermad,https://raw.githubusercontent.com/Kevin-Robertson/Powermad/master/Powermad.ps1,Machine-account and LDAP abuse helper for AD operations.

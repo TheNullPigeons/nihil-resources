@@ -42,7 +42,7 @@ url = "https://raw.githubusercontent.com/flozz/p0wny-shell/master/shell.php"
 enabled = true
 executable = false
 sha256 = ""
-notes = "Single-file PHP shell. Keep disabled unless explicitly needed."
+notes = "Single-file PHP shell (interactive web terminal). Drop it only where the engagement allows a webshell, and remove it afterwards."
 
 # Active Directory
 
