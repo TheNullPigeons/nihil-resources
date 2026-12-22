@@ -265,13 +265,15 @@ id = "chisel-windows"
 name = "chisel (Windows amd64)"
 category = "windows"
 profiles = ["full", "ad"]
-target = "windows/pivot/chisel_amd64.gz"
-kind = "url"
-url = "https://github.com/jpillora/chisel/releases/download/v1.10.1/chisel_1.10.1_windows_amd64.gz"
+target = "windows/pivot/chisel_amd64.zip"
+kind = "release_asset"
+github = "jpillora/chisel"
+asset_pattern = "^chisel_.*_windows_amd64\\.zip$"
+fallback_url = "https://github.com/jpillora/chisel/releases/download/v1.13.1/chisel_1.13.1_windows_amd64.zip"
 enabled = true
 executable = false
 sha256 = ""
-notes = "TCP tunnel / SOCKS5 proxy for Windows targets. Downloaded as .gz -extract before dropping: gunzip chisel_amd64.gz && mv chisel_amd64 chisel.exe"
+notes = "TCP tunnel / SOCKS5 proxy for Windows targets. Latest release, pinned v1.13.1 as fallback. Downloaded as .zip -extract before dropping: unzip chisel_amd64.zip"
 
 # Windows -transfer
 
@@ -296,12 +298,14 @@ name = "SharpHound"
 category = "windows"
 profiles = ["full", "ad"]
 target = "windows/enum/SharpHound_windows_x86.zip"
-kind = "url"
-url = "https://github.com/SpecterOps/SharpHound/releases/download/v2.12.0/SharpHound_v2.12.0_windows_x86.zip"
+kind = "release_asset"
+github = "SpecterOps/SharpHound"
+asset_pattern = "^SharpHound_v[0-9.]+_windows_x86\\.zip$"
+fallback_url = "https://github.com/SpecterOps/SharpHound/releases/download/v2.12.0/SharpHound_v2.12.0_windows_x86.zip"
 enabled = true
 executable = false
 sha256 = ""
-notes = "BloodHound CE data collector for Windows (v2.12.0, x86). Downloaded as .zip -extract before dropping: unzip SharpHound_windows_x86.zip. Drop SharpHound.exe on a domain-joined host, exfil the output .zip to BloodHound CE."
+notes = "BloodHound CE data collector for Windows (x86). Latest release, pinned v2.12.0 as fallback. Downloaded as .zip -extract before dropping: unzip SharpHound_windows_x86.zip. Drop SharpHound.exe on a domain-joined host, exfil the output .zip to BloodHound CE."
 
 # Windows -ADCS
 
@@ -510,6 +514,8 @@ notes = "ASHX helper that writes an ASPX shell."
 # ===========================================================================
 # kind = "release_asset" : resolve latest release of github=owner/repo and
 # pick the asset whose name matches the regex asset_pattern.
+# Optional `fallback_url`: pinned URL used when the latest release cannot be
+# resolved (API error, no matching asset).
 # ===========================================================================
 
 [[resource]]

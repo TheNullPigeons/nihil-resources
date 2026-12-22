@@ -65,7 +65,16 @@ def _process_release_asset(resource: dict, dry_run: bool, force: bool) -> str:
     if dry_run:
         return f"dry-run {resource['id']}: resolve latest {repo} /{pattern}/ -> {target.relative_to(REPO_ROOT)}"
 
-    asset_name, url = resolve_release_asset(repo, pattern)
+    note = ""
+    try:
+        asset_name, url = resolve_release_asset(repo, pattern)
+    except CatalogError as exc:
+        # Pinned fallback keeps the resource shippable when latest cannot be resolved.
+        url = resource.get("fallback_url")
+        if not url:
+            raise
+        asset_name = url.rsplit("/", 1)[-1]
+        note = f" [pinned fallback used: {exc}]"
     if extract:
         # Download to a temp file inside target dir, extract, then drop the archive.
         target.mkdir(parents=True, exist_ok=True)
@@ -75,11 +84,11 @@ def _process_release_asset(resource: dict, dry_run: bool, force: bool) -> str:
             extract_archive(archive_path, target)
         finally:
             archive_path.unlink(missing_ok=True)
-        return f"fetch   {resource['id']}: extracted {asset_name} -> {target.relative_to(REPO_ROOT)}/"
+        return f"fetch   {resource['id']}: extracted {asset_name} -> {target.relative_to(REPO_ROOT)}/{note}"
     download_url(url, target)
     if resource.get("executable"):
         target.chmod(0o755)
-    return f"fetch   {resource['id']}: wrote {target.relative_to(REPO_ROOT)} ({asset_name})"
+    return f"fetch   {resource['id']}: wrote {target.relative_to(REPO_ROOT)} ({asset_name}){note}"
 
 
 def _process_submodule(resource: dict, dry_run: bool) -> str:
