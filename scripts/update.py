@@ -8,7 +8,7 @@ Run from the repo root:
     ./scripts/update.py --dry-run             # show what would happen
     ./scripts/update.py --profile ad          # restrict to one profile
     ./scripts/update.py --kind release_asset  # only one kind
-    ./scripts/update.py linpeas mimikatz      # only listed ids
+    ./scripts/update.py linpeas-release mimikatz      # only listed ids
 
 After running, regenerates resources_list.csv at the repo root, then it is up
 to the maintainer to `git add -A && git commit && git push`.
@@ -174,7 +174,7 @@ def cmd_update(args: argparse.Namespace) -> int:
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="update.py", description=__doc__)
     parser.add_argument("ids", nargs="*", help="Restrict to these resource ids (default: all enabled).")
-    parser.add_argument("--profile", help="Filter by profile name (full|ad|web|ctf).")
+    parser.add_argument("--profile", help="Filter by profile name, as defined in catalog/profiles.toml (full, ad, web, defender, mobile).")
     parser.add_argument("--category", help="Filter by category (active-directory|linux|windows|web|wordlists|...).")
     parser.add_argument("--kind", choices=sorted(SUPPORTED_KINDS), help="Restrict to one kind.")
     parser.add_argument("--include-disabled", action="store_true", help="Process resources marked enabled=false too.")
