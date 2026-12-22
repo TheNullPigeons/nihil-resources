@@ -1,9 +1,14 @@
 version = 1
 
-# Manifest-first approach:
-# - keep entries disabled until the team has reviewed the source
-# - prefer pinned URLs and checksums before enabling a download
-# - targets are always relative to the repository root
+# How entries reach a container:
+# - kind="url": the file is usually committed too; `sync` only downloads it
+#   when missing (or with --force), so the URL must name a commit or release
+#   tag and sha256 must match the committed bytes. Files too heavy for git
+#   are listed in .gitignore and come from sync alone.
+# - kind="release_asset" / "submodule": refreshed by maintainers with
+#   update.py and shipped through git, so they are reviewed in the commit.
+# - enable an entry only once its source has been reviewed.
+# - targets are always relative to the repository root.
 
 [[resource]]
 id = "powerview"
