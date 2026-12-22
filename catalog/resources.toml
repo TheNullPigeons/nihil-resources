@@ -941,3 +941,16 @@ enabled = true
 executable = false
 sha256 = ""
 notes = "GodPotato fork with PowerShell/.NET reflection support. SeImpersonatePrivilege on Windows 8-11, Server 2012-2022."
+
+[[resource]]
+id = "checkport"
+name = "CheckPort"
+category = "windows"
+profiles = ["full", "ad"]
+target = "windows/relay/CheckPort.exe"
+kind = "url"
+url = "https://raw.githubusercontent.com/jakobfriedl/precompiled-binaries/5c447cea1ea90b3e3aafa5afa4f31a57657fd1f4/PrivilegeEscalation/KrbRelay/CheckPort.exe"
+enabled = true
+executable = false
+sha256 = "88b61c15b152274439f7639dbbeca8839b6ca20e52599cd6e1493a3e3533668f"
+notes = "KrbRelay companion (cube0x0/KrbRelay): finds a TCP port that SYSTEM is allowed to use through the Windows firewall, to pass as the KrbRelay -port value. No upstream release: prebuilt binary from jakobfriedl/precompiled-binaries, pinned by commit and sha256."
