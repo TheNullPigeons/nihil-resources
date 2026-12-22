@@ -2,7 +2,7 @@
 
 [profile.full]
 description = "Full image: all shared resource categories."
-categories = ["active-directory", "linux", "windows", "web", "wordlists", "cheatsheets", "bin"]
+categories = ["active-directory", "linux", "windows", "web", "defender", "mobile", "wordlists", "cheatsheets", "bin"]
 
 [profile.ad]
 description = "AD image: internal, Windows, and operator support resources."
@@ -14,8 +14,8 @@ categories = ["web", "linux", "wordlists", "cheatsheets", "bin"]
 
 [profile.defender]
 description = "Defender image: blue team, forensics and DFIR support resources."
-categories = ["wordlists", "cheatsheets", "bin"]
+categories = ["defender", "wordlists", "cheatsheets", "bin"]
 
 [profile.mobile]
 description = "Mobile image: Android and iOS application testing support resources."
-categories = ["wordlists", "cheatsheets", "bin"]
+categories = ["mobile", "wordlists", "cheatsheets", "bin"]
