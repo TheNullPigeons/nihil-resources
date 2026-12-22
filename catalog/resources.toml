@@ -778,6 +778,138 @@ enabled = true
 notes = "Splunk reverse shell payload collection. Abuse Splunk's scripted inputs to get RCE."
 
 [[resource]]
+id = "azurehound"
+name = "AzureHound"
+category = "active-directory"
+profiles = ["full", "ad"]
+target = "active-directory/collectors/AzureHound"
+kind = "submodule"
+repo = "https://github.com/SpecterOps/AzureHound"
+enabled = true
+notes = "BloodHound data collector for Microsoft Entra ID and Azure (source tree)."
+
+[[resource]]
+id = "mssqlhound"
+name = "MSSQLHound"
+category = "active-directory"
+profiles = ["full", "ad"]
+target = "active-directory/collectors/MSSQLHound"
+kind = "submodule"
+repo = "https://github.com/SpecterOps/MSSQLHound"
+enabled = true
+notes = "BloodHound OpenGraph collector for Microsoft SQL Server attack paths."
+
+[[resource]]
+id = "mimipenguin-repo"
+name = "mimipenguin (full repo)"
+category = "linux"
+profiles = ["full", "ad", "web"]
+target = "linux/credentials/mimipenguin"
+kind = "submodule"
+repo = "https://github.com/huntergregal/mimipenguin"
+enabled = true
+notes = "Dump login passwords from memory on Linux desktops. Full repo, pairs with the single-file mimipenguin entry."
+
+[[resource]]
+id = "mimipy"
+name = "mimipy"
+category = "linux"
+profiles = ["full", "ad", "web"]
+target = "linux/credentials/mimipy"
+kind = "submodule"
+repo = "https://github.com/n1nj4sec/mimipy"
+enabled = true
+notes = "Dump cleartext passwords from process memory on Linux."
+
+[[resource]]
+id = "impacket-examples-windows"
+name = "impacket-examples-windows"
+category = "windows"
+profiles = ["full", "ad"]
+target = "windows/binaries/impacket-examples"
+kind = "submodule"
+repo = "https://github.com/maaaaz/impacket-examples-windows"
+enabled = true
+notes = "Impacket example scripts compiled as standalone Windows executables."
+
+[[resource]]
+id = "winenum"
+name = "WinEnum"
+category = "windows"
+profiles = ["full", "ad"]
+target = "windows/enum/WinEnum"
+kind = "submodule"
+repo = "https://github.com/mattiareggiani/WinEnum"
+enabled = true
+notes = "Windows local enumeration script."
+
+[[resource]]
+id = "mailsniper"
+name = "MailSniper"
+category = "windows"
+profiles = ["full", "ad"]
+target = "windows/exchange/MailSniper"
+kind = "submodule"
+repo = "https://github.com/dafthack/MailSniper"
+enabled = true
+notes = "Search Exchange mailboxes for sensitive data, plus OWA/EWS password spraying and GAL enumeration."
+
+[[resource]]
+id = "powersharppack"
+name = "PowerSharpPack"
+category = "windows"
+profiles = ["full", "ad"]
+target = "windows/post-exploit/PowerSharpPack"
+kind = "submodule"
+repo = "https://github.com/S3cur3Th1sSh1t/PowerSharpPack"
+enabled = true
+notes = "C# offensive tools wrapped as PowerShell scripts for in-memory loading."
+
+[[resource]]
+id = "winpwn"
+name = "WinPwn"
+category = "windows"
+profiles = ["full", "ad"]
+target = "windows/post-exploit/WinPwn"
+kind = "submodule"
+repo = "https://github.com/S3cur3Th1sSh1t/WinPwn"
+enabled = true
+notes = "PowerShell automation for internal Windows recon and exploitation."
+
+[[resource]]
+id = "nishang"
+name = "nishang"
+category = "windows"
+profiles = ["full", "ad"]
+target = "windows/post-exploit/nishang"
+kind = "submodule"
+repo = "https://github.com/samratashok/nishang"
+enabled = true
+notes = "PowerShell offensive framework: shells, payloads and post-exploitation scripts."
+
+[[resource]]
+id = "setcbprivilege-abuse"
+name = "SeTcbPrivilege-Abuse"
+category = "windows"
+profiles = ["full", "ad"]
+target = "windows/privesc/SeTcbPrivilege-Abuse"
+kind = "submodule"
+repo = "https://github.com/b4lisong/SeTcbPrivilege-Abuse.git"
+enabled = true
+notes = "Privilege escalation by abusing SeTcbPrivilege."
+
+[[resource]]
+id = "inveigh-repo"
+name = "Inveigh (full repo)"
+category = "windows"
+profiles = ["full", "ad"]
+target = "windows/relay/Inveigh"
+kind = "submodule"
+repo = "https://github.com/Kevin-Robertson/Inveigh"
+enabled = true
+notes = "LLMNR/NBNS/mDNS spoofer and relay toolkit. Full repo, pairs with the single-file inveigh and inveigh-relay entries."
+
+[[resource]]
 id = "sharpefspotato"
 name = "SharpEfsPotato"
 category = "windows"
