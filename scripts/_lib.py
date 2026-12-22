@@ -77,6 +77,11 @@ def validate_catalog(resources: list[dict], profiles: dict[str, dict]) -> list[s
     seen_ids: set[str] = set()
     known_profiles = set(profiles)
 
+    for name, profile in profiles.items():
+        for category in profile.get("categories", []):
+            if not (REPO_ROOT / category).is_dir():
+                errors.append(f"profile {name}: category {category!r} has no directory in the repository")
+
     for index, resource in enumerate(resources, start=1):
         label = resource.get("id") or f"resource#{index}"
         rid = resource.get("id")

@@ -2,20 +2,20 @@
 
 [profile.full]
 description = "Full image: all shared resource categories."
-categories = ["setup", "active-directory", "linux", "windows", "web", "wordlists", "cheatsheets", "bin"]
+categories = ["active-directory", "linux", "windows", "web", "wordlists", "cheatsheets", "bin"]
 
 [profile.ad]
 description = "AD image: internal, Windows, and operator support resources."
-categories = ["setup", "active-directory", "linux", "windows", "wordlists", "cheatsheets", "bin"]
+categories = ["active-directory", "linux", "windows", "wordlists", "cheatsheets", "bin"]
 
 [profile.web]
 description = "Web image: webshells, templates, payloads, and small support resources."
-categories = ["setup", "web", "linux", "wordlists", "cheatsheets", "bin"]
+categories = ["web", "linux", "wordlists", "cheatsheets", "bin"]
 
 [profile.defender]
 description = "Defender image: blue team, forensics and DFIR support resources."
-categories = ["setup", "wordlists", "cheatsheets", "bin"]
+categories = ["wordlists", "cheatsheets", "bin"]
 
 [profile.mobile]
 description = "Mobile image: Android and iOS application testing support resources."
-categories = ["setup", "wordlists", "cheatsheets", "bin"]
+categories = ["wordlists", "cheatsheets", "bin"]
