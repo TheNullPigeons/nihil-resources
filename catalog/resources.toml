@@ -12,11 +12,11 @@ category = "active-directory"
 profiles = ["full", "ad"]
 target = "active-directory/enum/PowerView.ps1"
 kind = "url"
-url = "https://raw.githubusercontent.com/PowerShellMafia/PowerSploit/master/Recon/PowerView.ps1"
+url = "https://raw.githubusercontent.com/PowerShellMafia/PowerSploit/d943001a7defb5e0d1657085a77a0e78609be58f/Recon/PowerView.ps1"
 enabled = true
 executable = false
-sha256 = ""
-notes = "Classic AD enumeration helper. Review and pin before enabling."
+sha256 = "507e8666c239397561c58609f7ea569c9c49ddbb900cd260e7e42b02d03cfd87"
+notes = "Classic AD enumeration helper."
 
 [[resource]]
 id = "lse"
@@ -25,10 +25,10 @@ category = "linux"
 profiles = ["full"]
 target = "linux/enum/lse.sh"
 kind = "url"
-url = "https://raw.githubusercontent.com/diego-treitos/linux-smart-enumeration/master/lse.sh"
+url = "https://raw.githubusercontent.com/diego-treitos/linux-smart-enumeration/b83a26f91641f85705c802f44aacb2ec42002157/lse.sh"
 enabled = true
 executable = true
-sha256 = ""
+sha256 = "a0c526f560189c81bc66303b81e828edabc68deed7e7bd28aed55a792c6d25c3"
 notes = "Lightweight Linux enumeration script."
 
 [[resource]]
@@ -38,10 +38,10 @@ category = "web"
 profiles = ["full", "web"]
 target = "web/webshells/p0wny-shell.php"
 kind = "url"
-url = "https://raw.githubusercontent.com/flozz/p0wny-shell/master/shell.php"
+url = "https://raw.githubusercontent.com/flozz/p0wny-shell/c732d74337ddd36d92e1c3bbd8d47ffa71492c2a/shell.php"
 enabled = true
 executable = false
-sha256 = ""
+sha256 = "b3579bb886c6e511f1dc921bd082fec18a8a9cb1b3109d22f15a0c6a55e4d19a"
 notes = "Single-file PHP shell (interactive web terminal). Drop it only where the engagement allows a webshell, and remove it afterwards."
 
 # Active Directory
@@ -53,10 +53,10 @@ category = "active-directory"
 profiles = ["full", "ad"]
 target = "active-directory/relay/Inveigh.ps1"
 kind = "url"
-url = "https://raw.githubusercontent.com/Kevin-Robertson/Inveigh/master/Inveigh.ps1"
+url = "https://raw.githubusercontent.com/Kevin-Robertson/Inveigh/7aea2e7213c9e89ad13fb132d048cf589c6a03f7/Inveigh.ps1"
 enabled = true
 executable = false
-sha256 = ""
+sha256 = "cc7dd1d68dc3cc41f385afd000a516145cee2284b2526ee79dfd5e72278e2a23"
 notes = "PowerShell LLMNR/NBNS/mDNS/HTTP spoofing toolkit."
 
 [[resource]]
@@ -66,10 +66,10 @@ category = "active-directory"
 profiles = ["full", "ad"]
 target = "active-directory/relay/Inveigh-Relay.ps1"
 kind = "url"
-url = "https://raw.githubusercontent.com/Kevin-Robertson/Inveigh/master/Inveigh-Relay.ps1"
+url = "https://raw.githubusercontent.com/Kevin-Robertson/Inveigh/7aea2e7213c9e89ad13fb132d048cf589c6a03f7/Inveigh-Relay.ps1"
 enabled = true
 executable = false
-sha256 = ""
+sha256 = "a4ce9af8f57d22c1b0e6367eb8fc8a7993a285c9851d5aec75830e68124a4b0c"
 notes = "Relay-focused companion script for Inveigh."
 
 [[resource]]
@@ -79,10 +79,10 @@ category = "active-directory"
 profiles = ["full", "ad"]
 target = "active-directory/modify/Powermad.ps1"
 kind = "url"
-url = "https://raw.githubusercontent.com/Kevin-Robertson/Powermad/master/Powermad.ps1"
+url = "https://raw.githubusercontent.com/Kevin-Robertson/Powermad/3ad36e655d0dbe89941515cdb67a3fd518133dcb/Powermad.ps1"
 enabled = true
 executable = false
-sha256 = ""
+sha256 = "3e0009375dafae4f4977c85be5f33ca3f1cd0903815053c0307cd32bd59abd49"
 notes = "Machine-account and LDAP abuse helper for AD operations."
 
 [[resource]]
@@ -92,10 +92,10 @@ category = "active-directory"
 profiles = ["full", "ad"]
 target = "active-directory/modify/Invoke-DNSUpdate.ps1"
 kind = "url"
-url = "https://raw.githubusercontent.com/Kevin-Robertson/Powermad/master/Invoke-DNSUpdate.ps1"
+url = "https://raw.githubusercontent.com/Kevin-Robertson/Powermad/3ad36e655d0dbe89941515cdb67a3fd518133dcb/Invoke-DNSUpdate.ps1"
 enabled = true
 executable = false
-sha256 = ""
+sha256 = "954b9db4cb8b36a733079f1ee611e87a9b74ed03197a4b275776c232d6341828"
 notes = "PowerMad helper for AD-integrated DNS record updates."
 
 [[resource]]
@@ -105,10 +105,10 @@ category = "active-directory"
 profiles = ["full", "ad"]
 target = "active-directory/exploit/noPac.py"
 kind = "url"
-url = "https://raw.githubusercontent.com/Ridter/noPac/main/noPac.py"
+url = "https://raw.githubusercontent.com/Ridter/noPac/28465651f17467ae964723f637bf323ccdbb1aa1/noPac.py"
 enabled = true
 executable = false
-sha256 = ""
+sha256 = "6f2fd8935254683a70b77348a6e7d9c54e04a66df11e0336cb07929f274e4daa"
 notes = "CVE-2021-42278/42287 helper script."
 
 [[resource]]
@@ -118,10 +118,10 @@ category = "active-directory"
 profiles = ["full", "ad"]
 target = "active-directory/coerce/PetitPotam.py"
 kind = "url"
-url = "https://raw.githubusercontent.com/topotam/PetitPotam/main/PetitPotam.py"
+url = "https://raw.githubusercontent.com/topotam/PetitPotam/c5d5221dc5e6aac3bc7de97a34fa8d89c2f1900b/PetitPotam.py"
 enabled = true
 executable = false
-sha256 = ""
+sha256 = "5b27d34a29b92357f527efb54a1068c3cc8d7b5428e9fd61aae8790c6c73f348"
 notes = "MS-EFSRPC coercion PoC."
 
 [[resource]]
@@ -131,10 +131,10 @@ category = "active-directory"
 profiles = ["full", "ad"]
 target = "active-directory/coerce/dfscoerce.py"
 kind = "url"
-url = "https://raw.githubusercontent.com/Wh04m1001/DFSCoerce/main/dfscoerce.py"
+url = "https://raw.githubusercontent.com/Wh04m1001/DFSCoerce/e6f50871f17a881039afad9836a136db17d30d2b/dfscoerce.py"
 enabled = true
 executable = false
-sha256 = ""
+sha256 = "e96866e35932ab4054f155a23ced4b3247675e29e16bd2ec70611095c93afb2b"
 notes = "MS-DFSNM coercion helper."
 
 [[resource]]
@@ -144,10 +144,10 @@ category = "active-directory"
 profiles = ["full", "ad"]
 target = "active-directory/coerce/shadowcoerce.py"
 kind = "url"
-url = "https://raw.githubusercontent.com/ShutdownRepo/ShadowCoerce/main/shadowcoerce.py"
+url = "https://raw.githubusercontent.com/ShutdownRepo/ShadowCoerce/b4376ffa6e404993e79d2bec6650aed6953d5bdb/shadowcoerce.py"
 enabled = true
 executable = false
-sha256 = ""
+sha256 = "43eb75bc0248997273bd632dcab882d05238baa2387e346a6c1cca46abf77a00"
 notes = "MS-FSRVP coercion helper."
 
 # Linux
@@ -159,10 +159,10 @@ category = "linux"
 profiles = ["full", "ad", "web"]
 target = "linux/enum/LinEnum.sh"
 kind = "url"
-url = "https://raw.githubusercontent.com/rebootuser/LinEnum/master/LinEnum.sh"
+url = "https://raw.githubusercontent.com/rebootuser/LinEnum/c47f9b226d3ce2848629f25fe142c1b2986bc427/LinEnum.sh"
 enabled = true
 executable = true
-sha256 = ""
+sha256 = "bdefadb0a866f3e289711afccb46fa2fa1081ccfa3e89c22fdddbd57e48dda5b"
 notes = "Classic Linux enumeration script."
 
 [[resource]]
@@ -172,10 +172,10 @@ category = "linux"
 profiles = ["full", "ad", "web"]
 target = "linux/privesc/deepce.sh"
 kind = "url"
-url = "https://raw.githubusercontent.com/stealthcopter/deepce/master/deepce.sh"
+url = "https://raw.githubusercontent.com/stealthcopter/deepce/c36a6aa32e52ac517fb4eab9792a3750ea3bd214/deepce.sh"
 enabled = true
 executable = true
-sha256 = ""
+sha256 = "a99f9dfe6509faccc72463b2f9f49deb9068675a4e74c30f69952d062fd28ab6"
 notes = "Container escape and Docker enumeration helper."
 
 [[resource]]
@@ -185,10 +185,10 @@ category = "linux"
 profiles = ["full", "ad"]
 target = "linux/privesc/linikatz.sh"
 kind = "url"
-url = "https://raw.githubusercontent.com/CiscoCXSecurity/linikatz/master/linikatz.sh"
+url = "https://raw.githubusercontent.com/CiscoCXSecurity/linikatz/b06ec5f3310fa962823e00ff55661fc4b6799705/linikatz.sh"
 enabled = true
 executable = true
-sha256 = ""
+sha256 = "b7c4d76aab75fc6564e9f02ed475407ad94b7b17ffcf991cf33e859dea50ded2"
 notes = "Lightweight Linux credential extraction helper."
 
 [[resource]]
@@ -198,10 +198,10 @@ category = "linux"
 profiles = ["full", "ad", "web"]
 target = "linux/enum/mimipenguin.py"
 kind = "url"
-url = "https://raw.githubusercontent.com/huntergregal/mimipenguin/master/mimipenguin.py"
+url = "https://raw.githubusercontent.com/huntergregal/mimipenguin/ecb2ffcccaa32d7af039c6b22a4c25a88feb14e7/mimipenguin.py"
 enabled = true
 executable = false
-sha256 = ""
+sha256 = "79b478d9453cb18d2baf4387b65dc01b6a4f66a620fa6348fa8dbb8549a04a20"
 notes = "Linux credential scraping helper."
 
 [[resource]]
@@ -214,7 +214,7 @@ kind = "url"
 url = "https://gist.githubusercontent.com/mildred/67d22d7289ae8f16cae7/raw/214c213c9415da18a471d1ed04660022cce059ef/server.py"
 enabled = true
 executable = false
-sha256 = ""
+sha256 = "15f4f17b93ae3b059b539ae058e0ef908e3d24ba18a263d56128f4a36db11fe2"
 notes = "Very small Python HTTP PUT server for quick file drops."
 
 [[resource]]
@@ -224,10 +224,10 @@ category = "linux"
 profiles = ["full", "ad", "web"]
 target = "linux/enum/pspy64"
 kind = "url"
-url = "https://github.com/DominicBreuker/pspy/releases/latest/download/pspy64"
+url = "https://github.com/DominicBreuker/pspy/releases/download/v1.2.1/pspy64"
 enabled = true
 executable = true
-sha256 = ""
+sha256 = "c93f29a5cc1347bdb90e14a12424e6469c8cfea9a20b800bc249755f0043a3bb"
 notes = "Monitor Linux processes without root privileges."
 
 [[resource]]
@@ -237,10 +237,10 @@ category = "linux"
 profiles = ["full", "ad", "web"]
 target = "linux/enum/pspy32"
 kind = "url"
-url = "https://github.com/DominicBreuker/pspy/releases/latest/download/pspy32"
+url = "https://github.com/DominicBreuker/pspy/releases/download/v1.2.1/pspy32"
 enabled = true
 executable = true
-sha256 = ""
+sha256 = "1e38ac09d7851b22e16980abc58f93cabdc4a02859c56a2810aa51930277d450"
 notes = "32-bit pspy build."
 
 # Windows
@@ -271,10 +271,10 @@ category = "windows"
 profiles = ["full", "ad"]
 target = "windows/transfer/nc64.exe"
 kind = "url"
-url = "https://github.com/int0x33/nc.exe/raw/master/nc64.exe"
+url = "https://github.com/int0x33/nc.exe/raw/fa87aa42c460d34966efb998a1788efca6db11a7/nc64.exe"
 enabled = true
 executable = false
-sha256 = ""
+sha256 = "3e59379f585ebf0becb6b4e06d0fbbf806de28a4bb256e837b4555f1b4245571"
 notes = "Netcat for Windows 64-bit. Useful for reverse shells and quick file transfers from compromised hosts."
 
 # Windows -enum
@@ -346,10 +346,10 @@ category = "windows"
 profiles = ["full", "ad"]
 target = "windows/privesc/winPEAS.bat"
 kind = "url"
-url = "https://github.com/peass-ng/PEASS-ng/releases/latest/download/winPEAS.bat"
+url = "https://github.com/peass-ng/PEASS-ng/releases/download/20261221-50011f06/winPEAS.bat"
 enabled = true
 executable = false
-sha256 = ""
+sha256 = "cd45a0db52a7a887e34622c0af501cfcd67b65267517fe9964bd2d5af2e9d1a2"
 notes = "Batch wrapper for quick Windows enumeration."
 
 [[resource]]
@@ -359,10 +359,10 @@ category = "windows"
 profiles = ["full", "ad"]
 target = "windows/privesc/winPEAS.ps1"
 kind = "url"
-url = "https://raw.githubusercontent.com/peass-ng/PEASS-ng/master/winPEAS/winPEASps1/winPEAS.ps1"
+url = "https://raw.githubusercontent.com/peass-ng/PEASS-ng/1fc8b8f8164370deef779753893c129f5458eac4/winPEAS/winPEASps1/winPEAS.ps1"
 enabled = true
 executable = false
-sha256 = ""
+sha256 = "a23f21c682e944978b977b913a2d7902f0d234ab68b58b19d227cddcad13c039"
 notes = "PowerShell winPEAS variant."
 
 [[resource]]
@@ -372,10 +372,10 @@ category = "windows"
 profiles = ["full", "ad"]
 target = "windows/privesc/PowerUp.ps1"
 kind = "url"
-url = "https://raw.githubusercontent.com/PowerShellMafia/PowerSploit/master/Privesc/PowerUp.ps1"
+url = "https://raw.githubusercontent.com/PowerShellMafia/PowerSploit/d943001a7defb5e0d1657085a77a0e78609be58f/Privesc/PowerUp.ps1"
 enabled = true
 executable = false
-sha256 = ""
+sha256 = "9d59d4c128570eb80c0e8d13e2185030f93d965278b203c91dd196b2e1d3cd22"
 notes = "Windows privilege-escalation helper from PowerSploit."
 
 [[resource]]
@@ -385,10 +385,10 @@ category = "windows"
 profiles = ["full", "ad"]
 target = "windows/privesc/EnableAllTokenPrivs.ps1"
 kind = "url"
-url = "https://raw.githubusercontent.com/fashionproof/EnableAllTokenPrivs/master/EnableAllTokenPrivs.ps1"
+url = "https://raw.githubusercontent.com/fashionproof/EnableAllTokenPrivs/3f108e80d6c460a2e554b18e9d3391d976b93ed2/EnableAllTokenPrivs.ps1"
 enabled = true
 executable = false
-sha256 = ""
+sha256 = "303d8bfb40cda27d08a4d10308ef6d173cdbb7ad9f8e93755549e7517d042d97"
 notes = "Enables all token privileges for the current process via AdjustTokenPrivileges. Code by Lee Holmes, hosted by fashionproof. Used in HTB token-abuse labs (SeTakeOwnership, etc.)."
 
 [[resource]]
@@ -398,10 +398,10 @@ category = "windows"
 profiles = ["full", "ad"]
 target = "windows/shells/Invoke-PowerShellTcp.ps1"
 kind = "url"
-url = "https://raw.githubusercontent.com/samratashok/nishang/master/Shells/Invoke-PowerShellTcp.ps1"
+url = "https://raw.githubusercontent.com/samratashok/nishang/d87229d2112456470ad30a50edbf312463f2b09a/Shells/Invoke-PowerShellTcp.ps1"
 enabled = true
 executable = false
-sha256 = ""
+sha256 = "0f1e223eaf8b6d71f65960f8b9e14c98ba62e585334a6349bcd02216f4415868"
 notes = "Simple PowerShell reverse shell helper from Nishang."
 
 # Web
@@ -413,7 +413,7 @@ category = "wordlists"
 profiles = ["full", "ad", "web", "defender", "mobile"]
 target = "wordlists/fuzz.txt"
 kind = "url"
-url = "https://raw.githubusercontent.com/Bo0oM/fuzz.txt/master/fuzz.txt"
+url = "https://raw.githubusercontent.com/Bo0oM/fuzz.txt/8512da9892c1f88b5a62b958bec4a6b2974d66ed/fuzz.txt"
 enabled = true
 executable = false
 sha256 = "8c4b1861ac7b0cfc975e8d9a0eeeb715a0fe5c9b96127b397d02bcff3d0cd2b5"
@@ -426,10 +426,10 @@ category = "web"
 profiles = ["full", "web"]
 target = "web/webshells/php-reverse-shell.php"
 kind = "url"
-url = "https://raw.githubusercontent.com/pentestmonkey/php-reverse-shell/master/php-reverse-shell.php"
+url = "https://raw.githubusercontent.com/pentestmonkey/php-reverse-shell/8aa37ebe03d896b432c4b4469028e2bed75785f1/php-reverse-shell.php"
 enabled = true
 executable = false
-sha256 = ""
+sha256 = "b9a06b941da7bef9697ad1e645dc3b15b56e35407a0590e4ec18b8f3543645d9"
 notes = "Classic PHP reverse shell."
 
 [[resource]]
@@ -439,10 +439,10 @@ category = "web"
 profiles = ["full", "web"]
 target = "web/webshells/ASPX-Shell.aspx"
 kind = "url"
-url = "https://raw.githubusercontent.com/xl7dev/WebShell/master/Aspx/ASPX%20Shell.aspx"
+url = "https://raw.githubusercontent.com/xl7dev/WebShell/f7cd87feb5ef0375fc7a7cbcfea15713a3fb5c5b/Aspx/ASPX%20Shell.aspx"
 enabled = true
 executable = false
-sha256 = ""
+sha256 = "af1c00696243f8b062a53dad9fb8b773fa1f0395631ffe6c7decc42c47eedee7"
 notes = "Simple ASPX shell."
 
 [[resource]]
@@ -452,10 +452,10 @@ category = "web"
 profiles = ["full", "web"]
 target = "web/webshells/cmdjsp.jsp"
 kind = "url"
-url = "https://raw.githubusercontent.com/xl7dev/WebShell/master/Jsp/cmdjsp.jsp"
+url = "https://raw.githubusercontent.com/xl7dev/WebShell/f7cd87feb5ef0375fc7a7cbcfea15713a3fb5c5b/Jsp/cmdjsp.jsp"
 enabled = true
 executable = false
-sha256 = ""
+sha256 = "8448abdc419d97ace120d9f804e3ecd0547457ec4a77ce3a308b6d50b78ed608"
 notes = "Minimal JSP command shell."
 
 [[resource]]
@@ -465,10 +465,10 @@ category = "web"
 profiles = ["full", "web"]
 target = "web/webshells/devilzShell.jsp"
 kind = "url"
-url = "https://raw.githubusercontent.com/xl7dev/WebShell/master/Jsp/devilzShell.jsp"
+url = "https://raw.githubusercontent.com/xl7dev/WebShell/f7cd87feb5ef0375fc7a7cbcfea15713a3fb5c5b/Jsp/devilzShell.jsp"
 enabled = true
 executable = false
-sha256 = ""
+sha256 = "0e7176e1e40aa5f059ba14236f42d79af672ab1a097aa8a3a07092b055fb5571"
 notes = "JSP shell variant."
 
 [[resource]]
@@ -478,10 +478,10 @@ category = "web"
 profiles = ["full", "web"]
 target = "web/webshells/write_aspx_file.ashx"
 kind = "url"
-url = "https://raw.githubusercontent.com/xl7dev/WebShell/master/Ashx/write_aspx_file.ashx"
+url = "https://raw.githubusercontent.com/xl7dev/WebShell/f7cd87feb5ef0375fc7a7cbcfea15713a3fb5c5b/Ashx/write_aspx_file.ashx"
 enabled = true
 executable = false
-sha256 = ""
+sha256 = "7a307a1f9ba2ba079094e078395e58d277cc178216ea0799beb3502347e9ea28"
 notes = "ASHX helper that writes an ASPX shell."
 
 
