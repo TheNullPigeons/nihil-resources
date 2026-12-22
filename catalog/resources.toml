@@ -32,19 +32,6 @@ sha256 = ""
 notes = "Lightweight Linux enumeration script."
 
 [[resource]]
-id = "linpeas"
-name = "linPEAS"
-category = "linux"
-profiles = ["full"]
-target = "linux/privesc/linpeas.sh"
-kind = "url"
-url = "https://github.com/carlospolop/PEASS-ng/releases/latest/download/linpeas.sh"
-enabled = true
-executable = true
-sha256 = ""
-notes = "Good example of a resource that should be pinned to a release before activation."
-
-[[resource]]
 id = "p0wny-shell"
 name = "p0wny-shell"
 category = "web"
@@ -353,19 +340,6 @@ notes = "GhostPack Kerberos attack toolkit. No official compiled release -compil
 # Windows -privesc
 
 [[resource]]
-id = "winpeasx64"
-name = "winPEASx64"
-category = "windows"
-profiles = ["full", "ad"]
-target = "windows/privesc/winPEASx64.exe"
-kind = "url"
-url = "https://github.com/peass-ng/PEASS-ng/releases/latest/download/winPEASx64.exe"
-enabled = true
-executable = false
-sha256 = ""
-notes = "Windows privilege-escalation enumeration binary."
-
-[[resource]]
 id = "winpeas-bat"
 name = "winPEAS.bat"
 category = "windows"
@@ -530,7 +504,7 @@ asset_pattern = "^linpeas\\.sh$"
 enabled = true
 executable = true
 sha256 = ""
-notes = "Linux Privilege Escalation Awesome Script. Pinned to latest GitHub release (preferred over the kind=url 'linpeas' entry which tracks the master branch)."
+notes = "Linux Privilege Escalation Awesome Script. Pinned to latest GitHub release."
 
 [[resource]]
 id = "winpeas-x64"
