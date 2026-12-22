@@ -162,7 +162,7 @@ def cmd_update(args: argparse.Namespace) -> int:
             print(f"ERROR   {resource['id']}: {exc}", file=sys.stderr)
 
     if not args.dry_run:
-        _regenerate_csv(selected if args.ids else resources)
+        _regenerate_csv(resources)  # always the whole catalog: a partial run must not truncate it
         print(f"wrote   {CSV_PATH.relative_to(REPO_ROOT)} ({len(resources)} entries)")
 
     if failed:
